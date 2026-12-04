@@ -29,8 +29,24 @@ public class Estudiante
         
         // Otra sentencia
         System.out.println("Nombre: " + nombre);
-        
+    
         // Y otra sentencia
         System.out.println("Edad: " + edad);
+        System.out.println("Nota media: " + notaMedia);
+    }
+    
+    /**
+     * Método para actualizar la nota media del estudiante.
+     * No devuelve nada (void).
+     */
+    public void setNotaMedia (double nuevaNota) {
+        //'nuevaNota' es un PARÁMETRO (un tipo de variable local)
+        // 'notaMedia' es un ATRIBUTO (variable de instancia)
+        notaMedia = nuevaNota;
+        
+        // 'mensaje' es una VARIABLE LOCAL prura
+        // Solo existe desde que se declara hasta que se cierra el método
+        String mensaje = "AVISO: La nota ha sido actualizada.";
+        System.out.println(mensaje);
     }
 }
