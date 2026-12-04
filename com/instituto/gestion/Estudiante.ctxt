@@ -1,4 +1,7 @@
 #BlueJ class context
 comment0.target=Estudiante
 comment0.text=\r\n\ Representa\ a\ un\ estudiante\ de\ instituto.\r\n\ \r\n\ @author\ Nuria\ Botas\ \u00C1lvarez\ \r\n\ @version\ 04/02/2026\r\n
-numComments=1
+comment1.params=
+comment1.target=void\ mostrarInformacion()
+comment1.text=\r\n\ M\u00E9todo\ para\ mostrar\ la\ informacion\ del\ estudiante\ por\ consola.\r\n
+numComments=2
