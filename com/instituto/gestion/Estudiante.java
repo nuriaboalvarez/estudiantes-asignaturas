@@ -2,34 +2,19 @@ package com.instituto.gestion;
 
 
 /**
- * Write a description of class Estudiante here.
+ * Representa a un estudiante de instituto.
  * 
- * @author (your name) 
- * @version (a version number or a date)
+ * @author Nuria Botas Álvarez 
+ * @version 04/02/2026
  */
 public class Estudiante
 {
-    // instance variables - replace the example below with your own
-    private int x;
-
-    /**
-     * Constructor for objects of class Estudiante
-     */
-    public Estudiante()
-    {
-        // initialise instance variables
-        x = 0;
-    }
-
-    /**
-     * An example of a method - replace this comment with your own
-     * 
-     * @param  y   a sample parameter for a method
-     * @return     the sum of x and y 
-     */
-    public int sampleMethod(int y)
-    {
-        // put your code here
-        return x + y;
-    }
+    // Esta es la definion de la clase
+    // (Aquí dentro ira nuestro nuevo código)
+    
+    // --- Atributos (Variables de Instancia) ---
+    // Almacenan el estado (los datos) del objeto Estudiante
+    private String nombre;
+    private int edad;
+    private double notaMedia; // Un número decimal para la nota 
 }
