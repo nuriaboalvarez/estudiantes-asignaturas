@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=Asignatura
+comment0.text=\r\n\ Representa\ a\ una\ asignatura\ de\ instituto.\r\n\ \r\n\ @author\ Nuria\ Botas\ \u00C1lvarez\ \r\n\ @version\ 09/12/2026\r\n
+comment1.params=elNombre
+comment1.target=void\ setNombre(java.lang.String)
+comment2.params=losCreditos
+comment2.target=void\ setCreditos(int)
+comment3.params=
+comment3.target=void\ mostrarInfoAsignatura()
+numComments=4

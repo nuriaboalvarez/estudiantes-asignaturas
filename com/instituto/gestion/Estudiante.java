@@ -5,7 +5,7 @@ package com.instituto.gestion;
  * Representa a un estudiante de instituto.
  * 
  * @author Nuria Botas Álvarez 
- * @version 04/02/2026
+ * @version 04/12/2026
  */
 public class Estudiante {
     // Esta es la definion de la clase
