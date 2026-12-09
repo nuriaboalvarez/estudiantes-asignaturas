@@ -36,7 +36,7 @@ public class Principal {
         // --- Usar los otros métodos ---
         System.out.println("--- Actualizando notas... ---");
         estudiante1.setNotaMedia(7.5); // Le pasamos 7.5
-        estudiante1.setNotaMedia(4.2); // Le pasamos 4.2
+        estudiante2.setNotaMedia(4.2); // Le pasamos 4.2
         
         // Volvemos a mostrar la info para ver el cambio
         estudiante1.mostrarInformacion();
