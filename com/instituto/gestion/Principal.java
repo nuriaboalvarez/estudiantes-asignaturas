@@ -6,7 +6,6 @@ package com.instituto.gestion;
  * Contiene el método main.
  */
 public class Principal {
-    
     /**
      * El punto de entrada del programa.
      * Aquí es donde todo comienza.
@@ -14,6 +13,17 @@ public class Principal {
     public static void main(String[] args) {
         // (Aquí escribiremos el código para Usar la clase Estudiante)
         System.out.println("¡El programa se ha iniciado!");
+        
+        // 1. Crear (instanciar) un objeto usando el molde de Estudiante
+        Estudiante estudiante1 = new Estudiante();
+        
+        // 2. Asignar sus datos usando los SETTERS
+        estudiante1.setNombre("Ana García");
+        estudiante1.setEdad(20);
+        
+        // 3. Crear un segundo objeto y asignar sus datos
+        Estudiante estudiante2 = new Estudiante();
+        estudiante2.setNombre("Luis F. Martos");
+        estudiante2.setEdad(22);
     }
-
 }
